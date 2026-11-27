@@ -1,0 +1,11 @@
+{
+  "name": "epic-workflow",
+  "version": "0.1.0",
+  "description": "Grill an idea via forms, turn it into a GitHub epic with sequenced sub-issues, blockers and parallel waves, then open one PR that closes them all.",
+  "author": {
+    "name": "Francesco Colonna"
+  },
+  "repository": "https://github.com/frappacchio/claude-workflow-skills",
+  "license": "MIT",
+  "keywords": ["github", "epic", "issues", "planning", "grilling"]
+}

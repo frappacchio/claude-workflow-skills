@@ -1,0 +1,14 @@
+{
+  "name": "claude-workflow-skills",
+  "description": "Francesco Colonna's workflow plugins for Claude Code",
+  "owner": {
+    "name": "frappacchio"
+  },
+  "plugins": [
+    {
+      "name": "epic-workflow",
+      "source": "./plugins/epic-workflow",
+      "description": "Grill an idea via forms, turn it into a GitHub epic with sequenced sub-issues, blockers and parallel waves, then open one PR that closes them all."
+    }
+  ]
+}
